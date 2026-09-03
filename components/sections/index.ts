@@ -1,0 +1,14 @@
+export { SiteHeader } from "./site-header";
+export { HeroSection } from "./hero-section";
+export { BrandBandSection } from "./brand-band-section";
+export { ProofSection } from "./proof-section";
+export { ShowcaseSection } from "./showcase-section";
+export { HowItWorksSection } from "./how-it-works-section";
+export { VerifiesSection } from "./verifies-section";
+export { PlansSection } from "./plans-section";
+export { BlogSection } from "./blog-section";
+export { FaqSection } from "./faq-section";
+export { ExperiencesSection } from "./experiences-section";
+export { AgendaSection } from "./agenda-section";
+export { SiteFooter } from "./site-footer";
+export { CurtainStage } from "./curtain-stage";
