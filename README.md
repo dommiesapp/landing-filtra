@@ -7,7 +7,7 @@ Landing de producción de **Filtra**: IA que califica leads inmobiliarios por Wh
 La UI parte de los **defaults del stack** (shadcn neutral, sin design system de marca): el tema se define redefiniendo las CSS vars de [`app/globals.css`](app/globals.css).
 
 ## Setup local
-
+   
 ```bash
 npm install
 cp .env.example .env.local   # opcional: solo si quieres analytics en local
