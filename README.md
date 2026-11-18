@@ -9,7 +9,7 @@ La UI parte de los **defaults del stack** (shadcn neutral, sin design system de 
 ## Setup local
    
 ```bash
-npm install
+npm install.  
 cp .env.example .env.local   # opcional: solo si quieres analytics en local
 npm run dev                  # http://localhost:3000
 ```
