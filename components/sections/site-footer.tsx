@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/container";
 import { AgendaLink } from "@/components/cta/agenda-link";
 import { FacebookIcon, InstagramIcon } from "@/components/media/social-icons";
 import { site } from "@/config/site";
+import { legalPages } from "@/config/legal";
 
 const links = [
   { href: "/#como-funciona", label: "Cómo funciona" },
@@ -108,6 +109,22 @@ export function SiteFooter() {
                   >
                     {link.label}
                   </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+
+        {/* Legal: privacidad, términos y eliminación de datos (las pide Meta para la app de WhatsApp). */}
+        <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
+          <p>© 2026 Dommies S.A.C. · RUC 20615933482 · Filtra es su nombre comercial.</p>
+          <nav aria-label="Legal">
+            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+              {legalPages.map((page) => (
+                <li key={page.href}>
+                  <Link href={page.href} className="transition-colors hover:text-white">
+                    {page.label}
+                  </Link>
                 </li>
               ))}
             </ul>
